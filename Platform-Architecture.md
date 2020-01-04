@@ -7,19 +7,16 @@ A basic library containing components common to the client and server.  An examp
 Library that is used directly by Subnautica.  Contains monobehaviours, tcp client, and packet handlers.
 
 ### NitroxServer
-Core server application that manages Nitrox players.
+Server code library that knows about the packets sent between client and server. It should not reference any code of Subnautica directly.
+
+### NitroxServer-Subnautica
+Server application that is started by the NitroxLauncher project. It has serialization logic for Subnautica game entities which makes it easier to communicate with Nitrox clients. A future plan is to abstract away serialization to custom Nitrox objects instead of Subnautica game objects.
 
 ### NitroxPatcher
 Library that is injected into Subnautica.  Handles modifying internal data structures and bootstrapping the client. It depends on the Harmony library. 
 
 ### NitroxUnity
 Asset library for UI/Game components introduced by Nitrox.
-
-### NitroxInstaller
-Wix-based MSI installer for Nitrox.
-
-### NitroxInstallerActions
-Custom actions for installation, i.e. code injection, firewall rules, etc.
 
 ### NitroxTest
 Core unit testing project for all of the other projects.
