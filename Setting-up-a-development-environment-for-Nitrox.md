@@ -30,7 +30,9 @@ Please be aware that this mod is in its early stages of development, and that th
     3. Inside this class, search for the `Awake` method and then right-click -> Edit method.
     4. In the edit window, add an assembly reference to `NitroxPatcher`. This should be in the same directory as `Assembly-CSharp`. If not, follow step 1 to 3 of 'Nitrox setup' more carefully.
     5. Write: `NitroxPatcher.Main.Execute()` at the start of the method on a new line.
-    6. If you get compile errors like in [issue 221](../issues/211) you should be able to remove the offending lines without repercussions.
+    6. Hit compile once you're done writing the code.
+    7. If you get compile errors like in [issue 221](../issues/211) you should be able to remove the offending lines without repercussions.
+    8. Make sure to save the change to the Assembly-Csharp.dll and overwrite the file.
 
 ### Verify setup
 1. Run NitroxServer (if not already started) and verify that server window shows no (critical) errors.
