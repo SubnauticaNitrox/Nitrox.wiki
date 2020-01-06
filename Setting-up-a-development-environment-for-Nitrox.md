@@ -27,9 +27,10 @@ Please be aware that this mod is in its early stages of development, and that th
 
     1. Load up [dnSpy](https://github.com/0xd4d/dnSpy)
     2. Search for and open the `GameInput` class.
-    3. Add a reference to `NitroxPatcher`. This should be in the same directory as `Assembly-CSharp`. If not, follow step 1 to 3 more carefully.
-    4. Inject startup code: `NitroxPatcher.Main.Execute()` at the start of the method.
-    5. If you get compile errors like in [issue 221](../issues/211) you should be able to remove the offending lines without repercussions.
+    3. Inside this class, search for the `Awake` method and then right-click -> Edit method.
+    4. In the edit window, add an assembly reference to `NitroxPatcher`. This should be in the same directory as `Assembly-CSharp`. If not, follow step 1 to 3 of 'Nitrox setup' more carefully.
+    5. Write: `NitroxPatcher.Main.Execute()` at the start of the method on a new line.
+    6. If you get compile errors like in [issue 221](../issues/211) you should be able to remove the offending lines without repercussions.
 
 ### Verify setup
 1. Run NitroxServer (if not already started) and verify that server window shows no (critical) errors.
