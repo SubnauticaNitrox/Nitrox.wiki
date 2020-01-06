@@ -1,8 +1,8 @@
-The following software is used to install the Subnautica Nitrox Server and patch.
+The following software is used to build and contribute to Nitrox.
 
 ## Required tools
 **NOTE** If you know what you're doing you can, of course, pick your own poison. 
-1. [MS Visual Studio 2017 Community](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)
+1. [MS Visual Studio 2019 Community](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=16)
 2. [dnSpy](https://github.com/0xd4d/dnSpy/releases)
 3. [Git Bash](https://git-scm.com/download/win) (note: you can also install [msys2](http://www.msys2.org/) and install your favorite Unix tools + git from there)
 
@@ -14,5 +14,4 @@ The following software is used to install the Subnautica Nitrox Server and patch
 3. [Unity 5.6.2](https://unity3d.com/get-unity/download/archive) if you want to work on visual aspects of the mod/game.
    - Direct link: [Win64](https://download.unity3d.com/download_unity/a2913c821e27/Windows64EditorInstaller/UnitySetup64-5.6.2f1.exe)
 4. SonarLint / Resharper plugin for Visual Studio to help you improve your code quality.
-5. [WixToolKit](https://marketplace.visualstudio.com/items?itemName=RobMensching.WixToolsetVisualStudio2017Extension) if you want to compile the installer
 
