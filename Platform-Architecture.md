@@ -1,19 +1,29 @@
 The platform is separated into multiple projects:
 
-### NitroxModel
-A basic library containing components common to the client and server.  An example is the different packets sent between the two.
-
-### NitroxClient
-Library that is used directly by Subnautica.  Contains monobehaviours, tcp client, and packet handlers.
-
-### NitroxServer
-Server code library that knows about the packets sent between client and server. It should not reference any code of Subnautica directly.
+## Application projects
 
 ### NitroxServer-Subnautica
 Server application that is started by the NitroxLauncher project. It has serialization logic for Subnautica game entities which makes it easier to communicate with Nitrox clients. A future plan is to abstract away serialization to custom Nitrox objects instead of Subnautica game objects.
 
+### NitroxLauncher
+WPF application for starting the server and/or Subnautica. The launcher will inject the Nitrox client code before starting Subnautica.
+
+## Library projects
+
+### NitroxModel
+Contains code common to the client and server without referencing Subnautica code directly. For example: Packet classes that are serialized between client and server.
+
+### NitroxModel-Subnautica
+Contains code common to the client and server (like NitroxModel) with serialization logic for Subnautica game entities which makes it easier to communicate with Nitrox clients. A future plan is to abstract away serialization to custom Nitrox objects instead of Subnautica game objects.
+
 ### NitroxPatcher
-Library that is injected into Subnautica.  Handles modifying internal data structures and bootstrapping the client. It depends on the Harmony library. 
+Library that is injected into Subnautica. Handles modifying internal data structures and bootstrapping the client. It depends on the Harmony library. 
+
+### NitroxServer
+Server code library that knows about the packets sent between client and server. It should not reference any code of Subnautica directly.
+
+### NitroxClient
+Injected as a reference to Subnautica via the NitroxPatcher project.  Contains monobehaviours, tcp client, and packet handlers.
 
 ### NitroxUnity
 Asset library for UI/Game components introduced by Nitrox.
@@ -22,7 +32,7 @@ Asset library for UI/Game components introduced by Nitrox.
 Core unit testing project for all of the other projects.
 
 ### Harmony
-OpenSource library that helps modding games. Allows all kinds of cool stuff to modify original code.
+Open-Source library that helps modding games. Allows all kinds of cool stuff to modify (IL) code.
 
 ### Lidgren-Network
-OpenSource network library that facilitates all networking operations between clients and server.
+Open-Source network library that facilitates all networking operations between clients and server. LiteNetLib is also used as an alternative to this library.
