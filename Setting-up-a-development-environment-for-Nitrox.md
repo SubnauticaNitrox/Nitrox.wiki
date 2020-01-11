@@ -22,10 +22,8 @@ Please be aware that this mod is in its early stages of development, and that th
      1. Restart the IDE
      2. If it still fails to build then clear your IDE's index cache.
 5. Use the NitroxLauncher _or_ patch Subnautica to bootstrap Nitrox:
-    1. Use the built NitroxLauncher.exe to start the server and afterwards Subnautica.
-
+    1. Use the built NitroxLauncher.exe to start the server and afterwards Subnautica.  
     **OR**
-
     1. Load up [dnSpy](https://github.com/0xd4d/dnSpy)
     2. Search for and open the `GameInput` class.
     3. Inside this class, search for the `Awake` method and then right-click -> Edit method.
