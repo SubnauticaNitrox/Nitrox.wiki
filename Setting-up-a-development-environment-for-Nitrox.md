@@ -11,16 +11,17 @@ Please be aware that this mod is in its early stages of development, and that th
 4. If wanted add the root repository as upstream: `git remote add upstream https://github.com/SubnauticaNitrox/Nitrox.git`.
 
 ### Nitrox setup
-1. _If you have Subnautica installed via Steam in the default install location, skip this step._
+1. Get the most up-to-date version of Subnautica from Steam.
+2. _If you have Subnautica installed via Steam in the default install location, skip this step._
    1. Open `DevVars.targets.example`
    2. Adjust the line `<SubnauticaDir>C:\Program Files\Epic Games\Subnautica</SubnauticaDir>` to match the location of your Subnautica install directory.
    3. Save the file as `DevVars.targets`
       - **NOTE:** If you have this file, it will always use this directory and never use the default steam directory.
-2. Load `Nitrox.sln` inside Visual Studio
-3. Build entire solution to generate binaries. If build fails due to dependency issues then rebuild after trying the following:
+3. Load `Nitrox.sln` inside Visual Studio
+4. Build entire solution to generate binaries. If build fails due to dependency issues then rebuild after trying the following:
      1. Restart the IDE
      2. If it still fails to build then clear your IDE's index cache.
-4. Use the NitroxLauncher _or_ patch Subnautica to bootstrap Nitrox:
+5. Use the NitroxLauncher _or_ patch Subnautica to bootstrap Nitrox:
     1. Use the built NitroxLauncher.exe to start the server and afterwards Subnautica.
 
     **OR**
