@@ -26,6 +26,6 @@ Remembering these git commands will make it easier to manage your local forked r
 
 Merging your changes into the Nitrox repository is done through Pull Requests (PRs). You can create a PR from your one of your own branches through GitHub UI. Make sure you specify the Nitrox master branch while making a PR.
 
-Once the PR is created it will be visible to review. If a reviewer requests changes simply commit and push the changes on the branch that the PR is created on and GitHub will display your new changes in the PR.
+Once the PR is created it will be visible to review. If a reviewer requests changes, and you agree, you should make the changes on the same branch that you used for the PR. Commit and push this branch and it will update the PR with your changes.
 
 Suggestions for this crash course are appreciated.
