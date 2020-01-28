@@ -1,0 +1,25 @@
+Hello contributors!
+
+**Before you start**
+
+ - Fork the Nitrox repo on GitHub to your own account. Use this fork to pull/push changes.
+ - I've you're on GitHub then please share your account name with us so we know who's working on what.
+
+**Improving git workflow**
+
+Tips:
+ - Keep your local repo's master branch the same as the main repo of Nitrox. Create new local branches with git and commit your work on them. This will make it easier to try out the latest Nitrox code without having to delete, reset or stash your work.
+
+Run these commands once:
+ - `git remote add upstream https://github.com/SubnauticaNitrox/Nitrox.git` - Add Nitrox main repo as a remote so you can synchronize with changes from Nitrox
+
+Run these optional commands once to speed up workflow:
+ - `git config --global alias.amend "commit -a --amend --no-edit"` - If you forgot some changes after you made a commit then use this alias to quickly add the changes to the last commit: `git amend`.
+
+Remembering these git commands will make it easier to manage your local forked repository of Nitrox:
+ - `git fetch --all` - Refresh git cached index with changes from remote repositories. This is required before merging/rebasing from a remote repo to get latest changes.
+ - `git pull upstream master` - Make sure you are on **the local master branch** when pulling in changes from the main Nitrox repo.
+ - `git merge upstream/master` - Merge changes from the Nitrox master branch to the currently active branch. This creates a new merge commit.
+ - `git rebase upstream/master` - *Don't do this when someone else is working on **your specific** branch.* Applies changes from the Nitrox master branch to the current branch you're on and then reapplies the changes you've made on-top.
+
+Suggestions for this crash course are appreciated.
