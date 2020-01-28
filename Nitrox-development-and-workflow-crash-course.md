@@ -7,6 +7,8 @@ Hello contributors!
 
 **Improving git workflow**
 
+In case you want to learn more about git and its workflows, https://git-scm.com/book is an excellent place to start
+
 Tips:
  - Keep your local repo's master branch the same as the main repo of Nitrox. Create new local branches with git and commit your work on them. This will make it easier to try out the latest Nitrox code without having to delete, reset or stash your work.
 
@@ -28,4 +30,5 @@ Merging your changes into the Nitrox repository is done through Pull Requests (P
 
 Once the PR is created it will be visible to review. If a reviewer requests changes, and you agree, you should make the changes on the same branch that you used for the PR. Commit and push this branch and it will update the PR with your changes.
 
+***
 Suggestions for this crash course are appreciated.
