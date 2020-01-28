@@ -22,4 +22,10 @@ Remembering these git commands will make it easier to manage your local forked r
  - `git merge upstream/master` - Merge changes from the Nitrox master branch to the currently active branch. This creates a new merge commit.
  - `git rebase upstream/master` - *Don't do this when someone else is working on **your specific** branch.* Applies changes from the Nitrox master branch to the current branch you're on and then reapplies the changes you've made on-top.
 
+**Submitting and managing pull requests**
+
+Merging your changes into the Nitrox repository is done through Pull Requests (PRs). You can create a PR from your one of your own branches through GitHub UI. Make sure you specify the Nitrox master branch while making a PR.
+
+Once the PR is created it will be visible to review. If a reviewer requests changes simply commit and push the changes on the branch that the PR is created on and GitHub will display your new changes in the PR.
+
 Suggestions for this crash course are appreciated.
