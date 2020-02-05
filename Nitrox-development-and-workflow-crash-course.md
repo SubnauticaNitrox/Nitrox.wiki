@@ -3,7 +3,7 @@ Hello contributors!
 **Before you start**
 
  - Fork the Nitrox repo on GitHub to your own account. Use this fork to pull/push changes.
- - I've you're on GitHub then please share your account name with us so we know who's working on what.
+ - If you're on GitHub then please share your account name with us so we know who's working on what.
 
 **Improving git workflow**
 
