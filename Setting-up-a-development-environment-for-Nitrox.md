@@ -41,13 +41,12 @@ Please be aware that this mod is in its early stages of development, and that th
     - **NOTE:** There will probably be some errors, but nothing substantial in the first part regarding loading of Nitrox.
 5. In the client, join a new game by connecting through the multiplayer button in the UI. If you want to connect to your own server you can find the IP in the Nitrox server window.
 
-## Debugging Subnautica (!IMPORTANT! Currently not working: lack of dnspy mono.dll for new unity version (2019.2.8f1))
+## Debugging Subnautica
 
 1. Make sure you have the latest version of [dnSpy](https://github.com/0xd4d/dnSpy) installed.
 2. Swap Subnautica's release build `mono.dll` with dnSpy's patched version that can be debugged:
-    1. In the [dnSpy releases](https://github.com/0xd4d/dnSpy/releases), download the latest `Unity-debugging-5.x.zip` file.
-    2. After unzipping the file, navigate to `Unity-debugging/unity-5.6.2/win64` and pull out the `mono.dll` file.
-    3. Navigate to Subnautica's directory and swap out `Subnautica_Data/Mono/mono.dll` with the `mono.dll` you downloaded from GitHub.
+    1. Download the debug mono dll [here](https://github.com/SubnauticaNitrox/Nitrox/files/4303793/win64.zip).
+    2. Navigate to Subnautica's directory and swap out `MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll` with the `mono-2.0-bdwgc.dll` from the zip above.
 3. Start up Subnautica and dnSpy.
 4. While on the main menu, go to `Debug > Start Debugging` (or press `F5`) in dnSpy.
 5. Select `Unity (Connect)` as the Debug engine, and press OK.
