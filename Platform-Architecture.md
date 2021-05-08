@@ -8,7 +8,9 @@ Server application that is started by the NitroxLauncher project. It has seriali
 ### NitroxLauncher
 WPF application for starting the server and/or Subnautica. The launcher will inject the Nitrox client code before starting Subnautica.
 
-## Library projects
+***
+
+## Nitrox library projects
 
 ### NitroxModel
 Contains code common to the client and server without referencing Subnautica code directly. For example: Packet classes that are serialized between client and server.
@@ -31,8 +33,12 @@ Asset library for UI/Game components introduced by Nitrox.
 ### NitroxTest
 Core unit testing project for all of the other projects.
 
+***
+
+## Third party libraries
+
 ### Harmony
 Open-Source library that helps modding games. Allows all kinds of cool stuff to modify (IL) code.
 
-### Lidgren-Network
-Open-Source network library that facilitates all networking operations between clients and server. LiteNetLib is also used as an alternative to this library.
+### LiteNetLib
+Open-Source network library that facilitates all networking operations between clients and server.
