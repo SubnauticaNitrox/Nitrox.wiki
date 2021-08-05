@@ -17,7 +17,7 @@ Run these commands once:
 
 Run these optional commands once to speed up workflow:
  - `git config --global alias.amend "commit -a --amend --no-edit"` - If you forgot some changes after you made a commit then use this alias to quickly add the changes to the last commit: `git amend`.
- - `git config --global alias.pr "!f() { git fetch upstream pull/"$1"/head && git checkout FETCH_HEAD; }; f"` - Quickly checkout code from a PR by passing the PR number to this command.
+ - `git config --global alias.pr "!f() { git fetch upstream pull/"$1"/head && git checkout FETCH_HEAD; }; f"` - Quickly checkout code from a PR by passing the PR number to this command: `git pr 1337`
 
 Remembering these git commands will make it easier to manage your local forked repository of Nitrox:
  - `git fetch --all` - Refresh git cached index with changes from remote repositories. This is required before merging/rebasing from a remote repo to get latest changes.
