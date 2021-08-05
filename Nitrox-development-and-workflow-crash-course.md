@@ -1,5 +1,5 @@
-Welcome contributors!
-This page will help you with using git an a (more) optimal way.
+Welcome contributors!  
+This page will help you with using git in a (more) optimal way.
 
 **Before you start**
 
