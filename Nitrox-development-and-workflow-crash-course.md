@@ -17,16 +17,18 @@ Run these commands once:
 
 Run these optional commands once to speed up workflow:
  - `git config --global alias.amend "commit -a --amend --no-edit"` - If you forgot some changes after you made a commit then use this alias to quickly add the changes to the last commit: `git amend`.
+ - `git config --global alias.pr "!f() { git fetch upstream pull/"$1"/head && git checkout FETCH_HEAD; }; f"` - Quickly checkout code from a PR by passing the PR number to this command.
 
 Remembering these git commands will make it easier to manage your local forked repository of Nitrox:
  - `git fetch --all` - Refresh git cached index with changes from remote repositories. This is required before merging/rebasing from a remote repo to get latest changes.
  - `git pull upstream master` - Make sure you are on **the local master branch** when pulling in changes from the main Nitrox repo.
  - `git merge upstream/master` - Merge changes from the Nitrox master branch to the currently active branch. This creates a new merge commit.
  - `git rebase upstream/master` - *Don't do this when someone else is working on **your specific** branch.* Applies changes from the Nitrox master branch to the current branch you're on and then reapplies the changes you've made on-top.
+ - `git push <github-repo-url-ending-on-.git> HEAD:<name-of-pr-branch>` - Push a detached HEAD (anonymous branch) to the remote branch on someone's GitHub repo. Useful for adding your work on a to-be-merged PR that isn't your own.
 
 **Submitting and managing pull requests**
 
-Merging your changes into the Nitrox repository is done through Pull Requests (PRs). You can create a PR from one of your own branches through the GitHub UI. Make sure you specify the target branch as the Nitrox master while making a PR.
+Merging your changes into the Nitrox repository is done through Pull Requests (PRs). You can create a PR from one of your own branches through the GitHub UI. Make sure you specify the target branch as `master` while making a PR.
 
 Once the PR is created it will be visible to review. If a reviewer requests changes, and you agree, you should make the changes on the same branch that you used for the PR. Commit and push this branch and it will update the PR with your changes.
 
