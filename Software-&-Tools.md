@@ -9,8 +9,8 @@ The following software is used to build and contribute to Nitrox.
 ### Optional tools
 **NOTE** You may need some of these tools depending on your setup. If you're new to programming these are recommended.
 1. [SourceTree](https://www.sourcetreeapp.com/)
-   This is a visual tool to help with Git. Though it is highly recommended to learn the git commandline.
-2. Additional Microsoft .NET components, such as .NET SDK's and .NET targeting packs.
+   This is a visual tool to help with Git. Though it is highly recommended to learn [git](https://git-scm.com/).
+2. Additional Microsoft .NET components, such as [.NET SDKs](https://dotnet.microsoft.com/download/visual-studio-sdks) and .NET targeting packs.
 3. [Unity 2019.2.17f1](https://unity3d.com/get-unity/download/archive) if you want to work on visual aspects of the mod/game.
    - Direct link: [Win64](https://unity3d.com/get-unity/download?thank-you=update&download_nid=63274&os=Win)
 4. SonarLint / [ReSharper](https://www.jetbrains.com/de-de/resharper/) plugin for Visual Studio to help you improve your code quality.
