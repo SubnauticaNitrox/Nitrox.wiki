@@ -12,7 +12,8 @@ Please be aware that this mod is in its early stages of development, and that th
 
 ### Nitrox setup
 1. Load `Nitrox.sln` inside Visual Studio
-2. Build and run the Nitrox.BuildTool project first. This project finds your Subnautica installation and generates publicized DLLs from the game (you don't have to know what this means to be a Nitrox dev).
+2. Build and run the Nitrox.BuildTool project first. **We do not support pirated copies of Subnautica**  
+(This project finds your Subnautica installation and generates publicized DLLs from the game, you don't have to know what this means to be a Nitrox dev).
 3. Build the entire solution. If build fails due to dependency issues then rebuild after trying the following:
      1. Restart the IDE
      2. If it still fails to build then clear your IDE's index cache AND restart the IDE.
