@@ -12,22 +12,13 @@ Please be aware that this mod is in its early stages of development, and that th
 
 ### Nitrox setup
 1. Load `Nitrox.sln` inside Visual Studio
-2. Build and run the Nitrox.BuildTool project first. **We do not support pirated copies of Subnautica**  
+2. Run `dotnet restore`
+3. Build and run the Nitrox.BuildTool project first. **We do not support pirated copies of Subnautica**  
 (This project finds your Subnautica installation and generates publicized DLLs from the game, you don't have to know what this means to be a Nitrox dev).
-3. Build the entire solution. If build fails due to dependency issues then rebuild after trying the following:
+4. Build the entire solution. If build fails due to dependency issues then rebuild after trying the following:
      1. Restart the IDE
      2. If it still fails to build then clear your IDE's index cache AND restart the IDE.
-4. Use the NitroxLauncher _or_ patch Subnautica to bootstrap Nitrox:
-    1. Use the built NitroxLauncher.exe to start the server and Subnautica.  
-    **OR**
-    1. Load up [dnSpy](https://github.com/0xd4d/dnSpy)
-    2. Search for and open the `GameInput` class.
-    3. Inside this class, search for the `Awake` method and then right-click -> Edit method.
-    4. In the edit window, add an assembly reference to `NitroxPatcher`. This should be in the same directory as `Assembly-CSharp`. If not, follow step 1 to 3 of 'Nitrox setup' more carefully.
-    5. Write: `NitroxPatcher.Main.Execute()` at the start of the method on a new line.
-    6. Hit compile once you're done writing the code.
-    7. If you get compile errors like in [issue 221](../issues/211) you should be able to remove the offending lines without repercussions.
-    8. Make sure to save the change to the Assembly-Csharp.dll and overwrite the file.
+5. Use the built NitroxLauncher.exe to start the server and Subnautica:
 
 ### Verify setup
 1. Run NitroxServer (if not already started) and verify that server window shows no (critical) errors.
