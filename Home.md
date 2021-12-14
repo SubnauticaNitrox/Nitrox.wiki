@@ -1,7 +1,7 @@
 ![Nitrox](https://camo.githubusercontent.com/7143d07aee111adaa66453da547a010bdffd5b09/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f6e6974726f786d6f642f4c6f676f2e706e67)
 # Subnautica Nitrox
 
-The is the wiki for an open-source, multiplayer modification for the game [Subnautica](https://unknownworlds.com/subnautica/).
+This is the wiki for an open-source, multiplayer modification for the game [Subnautica](https://unknownworlds.com/subnautica/).
 
 ## FAQ
 ### What is the current status?
