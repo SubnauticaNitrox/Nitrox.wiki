@@ -10,15 +10,15 @@ Please be aware that this mod is in its early stages of development, and that th
    - `git submodule update --init --recursive`. This command can also be used to fetch and update changes.
 4. If wanted add the root repository as upstream: `git remote add upstream https://github.com/SubnauticaNitrox/Nitrox.git`.
 
-### Nitrox setup
-1. Load `Nitrox.sln` inside Visual Studio
+### Nitrox setup (using an IDE)
+1. Load `Nitrox.sln` inside MS Visual Studio or JetBrains Rider
 2. Run `dotnet restore`
 3. Build and run the Nitrox.BuildTool project first. **We do not support pirated copies of Subnautica**  
 (This project finds your Subnautica installation and generates publicized DLLs from the game, you don't have to know what this means to be a Nitrox dev).
 4. Build the entire solution. If build fails due to dependency issues then rebuild after trying the following:
      1. Restart the IDE
      2. If it still fails to build then clear your IDE's index cache AND restart the IDE.
-5. Use the built NitroxLauncher.exe to start the server and Subnautica:
+5. Use the built NitroxLauncher.exe to start the server and Subnautica.
 
 ### Verify setup
 1. Run NitroxServer (if not already started) and verify that server window shows no (critical) errors.
