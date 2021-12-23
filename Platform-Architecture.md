@@ -33,15 +33,5 @@ Injected as a reference to Subnautica via the NitroxPatcher project.  Contains m
 ### NitroxUnity
 Asset library for UI/Game components introduced by Nitrox.
 
-### NitroxTest
+### Nitrox.Test
 Core unit testing project for all of the other projects.
-
-***
-
-## Third party libraries
-
-### Harmony
-Open-Source library that helps modding games. Allows all kinds of cool stuff to modify (IL) code.
-
-### LiteNetLib
-Open-Source network library that facilitates all networking operations between clients and server.
