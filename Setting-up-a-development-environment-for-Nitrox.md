@@ -20,6 +20,12 @@ Please be aware that this mod is in its early stages of development, and that th
      2. If it still fails to build then clear your IDE's index cache AND restart the IDE.
 5. Use the built NitroxLauncher.exe to start the server and Subnautica.
 
+### Nitrox setup (CLI)
+```
+dotnet run --project Nitrox.BuildTool
+dotnet build
+```
+
 ### Verify setup
 1. Run NitroxServer (if not already started) and verify that server window shows no (critical) errors.
 2. Start Subnautica (if not already started).
