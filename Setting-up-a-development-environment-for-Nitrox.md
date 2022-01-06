@@ -5,7 +5,7 @@ Please be aware that this mod is in its early stages of development, and that th
 ### Repository setup
 1. Fork the repository to your own Github account (use the fork button top-right).
 2. Pull git repository locally: `git clone https://github.com/your-github-name/Nitrox.git`
-3. If wanted add the main Nitrox repository as upstream (**recommended**): `git remote add upstream https://github.com/SubnauticaNitrox/Nitrox.git`.
+3. If you want to add the main Nitrox repository as upstream (**recommended**): `git remote add upstream https://github.com/SubnauticaNitrox/Nitrox.git`.
 
 ### Nitrox setup (using an IDE)
 1. Load `Nitrox.sln` inside MS Visual Studio or JetBrains Rider
