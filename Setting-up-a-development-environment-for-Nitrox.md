@@ -29,7 +29,7 @@ dotnet build
 3. If you see a `Multiplayer` button then Nitrox has been bootstrapped successfully.
 4. Verify Subnautica logs from the `Nitrox Logs` folder in the launcher directory or `%UserProfile%\AppData\LocalLow\Unknown Worlds\Subnautica\Player.log` (Search for `nitrox`, verify no code exceptions)
     - **NOTE:** There will probably be some errors, but nothing substantial in the first part regarding loading of Nitrox.
-5. In the client, join a new game by connecting through the multiplayer button in the UI. If you want to connect to your own server you can find the IP in the Nitrox server window.
+5. On the main menu of Subnautica, join a new game by connecting through the multiplayer button in the UI. If you want to connect to your own server, use the "My server" option which uses 127.0.0.1/localhost IP.
 
 ## Debugging Subnautica
 
