@@ -1,4 +1,4 @@
-The platform is separated into multiple projects:
+![Nitrox-Architecture](https://user-images.githubusercontent.com/23176718/164521320-c808ce81-3c94-4694-8dfa-395438669677.png)
 
 ## Application projects
 
