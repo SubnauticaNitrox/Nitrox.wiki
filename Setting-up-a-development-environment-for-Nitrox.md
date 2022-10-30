@@ -4,7 +4,7 @@ Please be aware that this mod is in its early stages of development, and that th
 
 ### Repository setup
 1. Fork the repository to your own Github account (use the fork button top-right).
-2. Pull git repository locally: `git clone https://github.com/your-github-name/Nitrox.git`
+2. Pull git repository locally: `git clone https://github.com/<your-github-name>/Nitrox.git`
 3. If you want to add the main Nitrox repository as upstream (**recommended**): `git remote add upstream https://github.com/SubnauticaNitrox/Nitrox.git`.
 
 ### Nitrox setup (using an IDE)
@@ -12,10 +12,10 @@ Please be aware that this mod is in its early stages of development, and that th
 2. Run `dotnet restore`
 3. Build and run the Nitrox.BuildTool project first. **We do not support pirated copies of Subnautica**  
 (This project finds your Subnautica installation and generates publicized DLLs from the game, you don't have to know what this means to be a Nitrox dev).
-4. Build the entire solution. If build fails due to dependency issues then rebuild after trying the following:
-     1. Restart the IDE
-     2. If it still fails to build then clear your IDE's index cache AND restart the IDE.
-5. Use the built NitroxLauncher.exe to start the server and Subnautica.
+4. Restart the IDE
+5. Build the entire solution. If build fails due to dependency issues then rebuild after trying the following:
+     1. If it fails to build then clear your IDE's index cache AND restart the IDE.
+6. Use the built NitroxLauncher.exe to start the server and Subnautica.
 
 ### Nitrox setup (CLI)
 ```
@@ -33,7 +33,7 @@ dotnet build
 
 ## Debugging Subnautica
 
-1. Make sure you have the latest version of [dnSpy](https://github.com/0xd4d/dnSpy) installed.
+1. Make sure you have the latest version of [dnSpy](https://github.com/0xd4d/dnSpy) or [dnSpyEx](https://github.com/dnSpyEx/dnSpy) installed.
 2. Swap Subnautica's release build `mono.dll` with dnSpy's patched version that can be debugged:
     1. Download the debug mono dll [here](https://github.com/SubnauticaNitrox/Nitrox/files/4303793/win64.zip).
     2. Navigate to Subnautica's directory and swap out `MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll` with the `mono-2.0-bdwgc.dll` from the zip above.
