@@ -9,10 +9,11 @@ The following software is used to build and contribute to Nitrox.
 ### Optional tools
 **NOTE** You may need some of these tools depending on your setup. If you're new to programming these are recommended.
 1. [dnSpy](https://github.com/0xd4d/dnSpy/releases) or [dnSpyEx](https://github.com/dnSpyEx/dnSpy) To decompile and live debug Subnautica code
-2. [SourceTree](https://www.sourcetreeapp.com/)
+2. [UABEA](https://github.com/nesrak1/UABEA) Unity game assets viewer
+3. [SourceTree](https://www.sourcetreeapp.com/)
    This is a visual tool to help with Git. Though it is highly recommended to learn [git](https://git-scm.com/).
-3. Additional Microsoft .NET components, such as [.NET SDKs](https://dotnet.microsoft.com/download/visual-studio-sdks) and .NET targeting packs.
-4. [Unity 2019.2.17f1](https://unity3d.com/get-unity/download/archive) if you want to work on visual aspects of the mod/game.
+4. Additional Microsoft .NET components, such as [.NET SDKs](https://dotnet.microsoft.com/download/visual-studio-sdks) and .NET targeting packs.
+5. [Unity 2019.2.17f1](https://unity3d.com/get-unity/download/archive) if you want to work on visual aspects of the mod/game.
    - Direct link: [Win64](https://unity3d.com/get-unity/download?thank-you=update&download_nid=63274&os=Win)
-5. SonarLint / [ReSharper](https://www.jetbrains.com/de-de/resharper/) plugin for Visual Studio to help you improve your code quality.
+6. SonarLint / [ReSharper](https://www.jetbrains.com/de-de/resharper/) plugin for Visual Studio to help you improve your code quality.
 
