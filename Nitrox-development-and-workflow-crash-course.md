@@ -23,7 +23,7 @@ In case you want to learn more about git and its workflows, https://git-scm.com/
 
 ### Remembering these git commands will make it easier to manage your local forked repository of Nitrox
  - `git fetch --all` - Refresh git cached index with changes from remote repositories. This is required before merging/rebasing from a remote repo to get latest changes.
- - `git pull upstream master` - Make sure you are on **the local master branch** when pulling in changes from the main Nitrox repo.
+ - `git pull --rebase upstream master` - Make sure you are on **the local master branch** when pulling in changes from the main Nitrox repo.
  - `git merge upstream/master` - Merge changes from the Nitrox master branch to the currently active branch. This creates a new merge commit.
  - `git rebase upstream/master` - *Don't do this when someone else is working on **your specific** branch.* Applies changes from the Nitrox master branch to the current branch you're on and then reapplies the changes you've made on-top.
  - `git push <github-repo-url-ending-on-.git> HEAD:<name-of-pr-branch>` - Push a detached HEAD (anonymous branch) to the remote branch on someone's GitHub repo. Useful for adding your work on a to-be-merged PR that isn't your own.
