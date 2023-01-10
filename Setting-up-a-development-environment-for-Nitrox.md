@@ -22,6 +22,10 @@ Please be aware that this mod is in its early stages of development, and that th
 dotnet run --project Nitrox.BuildTool
 dotnet build
 ```
+For release builds, run this command:
+```
+dotnet build -c Release
+```
 
 ### Verify setup
 1. Run NitroxServer (if not already started) and verify that server window shows no (critical) errors.
