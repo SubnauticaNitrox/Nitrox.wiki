@@ -33,6 +33,66 @@ git config --global alias.pr '!f() { git fetch upstream "pull/$1/head" && git ch
  - `git rebase upstream/master` - *Don't do this when someone else is working on **your specific** branch.* Applies changes from the Nitrox master branch to the current branch you're on and then reapplies the changes you've made on-top.
  - `git push <github-repo-url-ending-on-.git> HEAD:<name-of-pr-branch>` - Push a detached HEAD (anonymous branch) to the remote branch on someone's GitHub repo. Useful for adding your work on a to-be-merged PR that isn't your own.
 
+#### Git extras
+<details>
+  <summary>Git alias to synchronize local working branch with remote (upstream/origin) default branch</summary>
+
+
+  Add following to a .sh file and register the alias like: `git config --global alias.sync "!sh -c '~/gitaliases/sync.sh'"`
+  ```sh
+set -e
+
+has_uncommitted_changes() {
+    (( $(git status --porcelain=v1 2>/dev/null | wc -l) > 0 ))
+}
+
+get_local_active_branch() {
+    git branch --show
+}
+
+get_local_default_branch() {
+    git config --get init.defaultBranch
+}
+
+# Sourced from: https://stackoverflow.com/a/61357104/1277156
+get_upstream_remote_name() {
+    git remote | egrep -o '(upstream|origin)' | tail -1
+}
+
+# Sourced from: https://stackoverflow.com/a/61357104/1277156
+get_upstream_remote_default_branch() {
+    git remote show "$(get_upstream_remote_name)" | awk '/HEAD branch/ {print $NF}'
+}
+
+throw_error() {
+    echo "Sync aborted: $1" >&2
+    exit 1
+}
+
+# Store computed git info into variables and do error handling
+local_working_branch=$(get_local_active_branch)
+[[ "${local_working_branch}" == "" ]] && throw_error "Synchronizing to detached HEAD is unsupported"
+has_uncommitted_changes && throw_error "Uncommitted changes on active branch '${local_working_branch}'"
+local_default_branch=$(get_local_default_branch)
+[[ "${local_default_branch}" == "" ]] && throw_error "Local default branch is unknown"
+remote_name="$(get_upstream_remote_name)"
+[[ "${remote_name}" == "" ]] && throw_error "Remote name is unknown"
+remote_default_branch="$(get_upstream_remote_default_branch)"
+[[ "${remote_default_branch}" == "" ]] && throw_error "Remote default branch is unknown"
+
+# Execute fetch from upstream/default-branch
+echo "Updating local default branch '${local_default_branch}' with changes from '${remote_name}/${remote_default_branch}'"
+[[ "${local_working_branch}" == "${local_default_branch}" ]] || git checkout "${local_default_branch}"
+git pull --rebase "${remote_name}" "${remote_default_branch}"
+[[ "$(get_local_active_branch)" == "${local_working_branch}" ]] || git checkout "${local_working_branch}"
+
+# (Optional) Execute merge from local default branch to working branch (if different)
+if [[ "${local_working_branch}" != "${local_default_branch}" ]]; then
+    git merge "${local_default_branch}"
+fi
+  ```
+</details>
+
 ## Submitting and managing pull requests
 
 Merging your changes into the Nitrox repository is done through Pull Requests (PRs). You can create a PR from one of your own branches through the GitHub UI. Make sure you specify the target branch as `master` while making a PR.
