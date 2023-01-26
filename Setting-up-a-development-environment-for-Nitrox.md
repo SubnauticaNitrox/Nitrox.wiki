@@ -18,6 +18,7 @@ Please be aware that this mod is in its early stages of development, and that th
 6. Use the built NitroxLauncher.exe to start the server and Subnautica.
 
 ### Nitrox setup (CLI)
+Make sure you have an up-to-date Microsoft .NET SDK: https://dotnet.microsoft.com/en-us/download
 ```
 dotnet run --project Nitrox.BuildTool
 dotnet build
