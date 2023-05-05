@@ -43,4 +43,4 @@ For an overview of the project, see the [main github page](https://github.com/Su
 * [Platform Architecture Information](https://github.com/SubnauticaNitrox/Nitrox/wiki/Platform-Architecture)
 
 # Setting up your development environment
-If you are looking to just play with this mod, please see [this](https://www.youtube.com/watch?v=Mw1lzj5l2zk) video. If you are looking to compile the project from scratch and make contributions, please go [here](https://github.com/SubnauticaNitrox/Nitrox/wiki/Setting-up-a-development-environment-for-Nitrox).
+If you are looking to just play with this mod, please see [this](https://www.youtube.com/watch?v=Mw1lzj5l2zk) video. If you are looking to compile the project from scratch and make contributions, please go [here](https://github.com/SubnauticaNitrox/Nitrox/wiki/2.-Setting-up-a-development-environment-for-Nitrox).
